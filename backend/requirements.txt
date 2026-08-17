@@ -1,0 +1,38 @@
+# B-core (headless pipeline) + B-api (FastAPI wrapper) dependencies.
+# Pinned with >= per project convention; tested against the versions available
+# at build time (2026-08-16).
+
+# --- core / models ---
+pydantic>=2.7
+python-dotenv>=1.0
+
+# --- networking ---
+httpx>=0.27
+feedparser>=6.0.11
+beautifulsoup4>=4.12
+lxml>=5.2
+readability-lxml>=0.8.1
+playwright>=1.44
+
+# --- export ---
+openpyxl>=3.1
+gspread>=6.1
+google-auth>=2.29
+
+# --- entity resolution ---
+rapidfuzz>=3.9
+
+# --- LLM providers: plain httpx used for gemini/groq/openrouter REST calls, no extra SDK needed ---
+
+# --- api layer (backend/app) ---
+fastapi>=0.111
+uvicorn[standard]>=0.30
+sse-starlette>=2.1
+
+# --- testing ---
+pytest>=8.2
+pytest-asyncio>=0.23
+
+# --- docs (architecture.pdf rendering only) ---
+reportlab>=4.2
+pypdf>=4.2

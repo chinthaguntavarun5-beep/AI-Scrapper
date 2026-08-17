@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+*.db
+TOKENS.md
+node_modules/
+dist/
